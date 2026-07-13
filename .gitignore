@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+*.pdf
+*.json
+*.csv
+*.tsv
+*.xlsx
+*.log
+.DS_Store
